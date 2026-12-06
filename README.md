@@ -9,9 +9,9 @@ My learning log for Python, data science and (soon) machine learning, built up t
 |---|---|
 | Python Fundamentals(Part 1) | Basics, practice set |
 | Python Fundamentals(Part 2) | Conditionals, loops, functions |
-| Python fundamentals(Part 3) | Strings, lists, tuples, sets, dictionaries |
+| Python Fundamentals(Part 3) | Strings, lists, tuples, sets, dictionaries |
 | Python Fundamentals(Part 4) | OOP: classes, encapsulation, inheritance, polymorphism, abstraction |
-| Python Fundamentals(part 5) | File I/O, JSON, exception handling, list comprehensions |
+| Python Fundamentals(Part 5) | File I/O, JSON, exception handling, list comprehensions |
 | Question Set_CWH | Extra practice problems |
 
 ### Data Science
