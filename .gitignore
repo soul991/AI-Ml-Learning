@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+tempCodeRunnerFile.py
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
